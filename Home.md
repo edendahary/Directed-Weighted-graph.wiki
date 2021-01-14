@@ -3,8 +3,9 @@
 ## Directed weighted graph
 ![](https://github.com/edendahary/Ex3-OOP/blob/master/2021-01-14%20(1).png)
 
-### in this wiki I run my code on Python ,Java , and Networkx and compare with them how much time it take to do the 3 algo function:
-### Comparisons
+### In this wiki I run my code on my computer on Python ,Java , and Networkx and compare with them how much time it take to do the 3 algo function:
+
+## My computer :Intel i7-10750H ,16GB RAM
 
 ## Shortest_path
 
